@@ -52,7 +52,6 @@ Desktop.ini
 dist
 
 # VSCode
-.vscode
 
 # Project specific
 app-server/**/devices.json
@@ -69,3 +68,4 @@ debian
 _site
 .jekyll-metadata
 Gemfile.lock
+config.bat
